@@ -1,0 +1,2 @@
+# The original that run.py compares with
+qrcode==8.3.1
